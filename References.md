@@ -34,3 +34,9 @@ Taxi Cab Service Start Up Sample Business Plan
 
 ###Similar Solutions###
 http://www.tagmytaxi.com/features.html   
+
+
+###Software Development Methodology###
+http://jbehave.org/   
+https://cucumber.io/   
+https://www.youtube.com/watch?v=Gx-gHPL1vVg   
