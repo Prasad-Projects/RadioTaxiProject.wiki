@@ -4,6 +4,7 @@
 * The Agile Manifesto and the motivation behind it
 * Introduction to Agile style of development
 * Importance of teams
+
 ## Chapter 2 - Beginning Agility
 * Importance of a professional attitude
 * Lays out some good practices -
