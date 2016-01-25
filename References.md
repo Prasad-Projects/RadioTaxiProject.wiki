@@ -25,18 +25,22 @@ http://www.team-bhp.com/forum/indian-car-scene/68334-meru-easy-cab-business-mode
 http://www.bgr.in/news/uber-changes-business-model-in-delhi-while-it-awaits-radio-taxi-license/   
 http://www.huffingtonpost.in/2014/12/29/delhi-government-radio-ta_n_6390036.html   
 
-###Potential Books###
+###Potential Domain-Knowledge Books###
 Taxi!: Cabs and Capitalism in New York City
 How To Build A Taxi Business (Special Edition): The Only Book You Need To Launch, Grow & Succeed   
 How to Start a Taxi Service Business   
 Philly: The Real Cab Business   
 Taxi Cab Service Start Up Sample Business Plan   
 
+###Software Development Books###
+Java Extreme Programming Cookbook by Eric M. Burke, Brian M. Coyner   
+Professional Java Tools for Extreme Programming by Richard Hightower, Warner Onstine et al.  
+
 ###Similar Solutions###
 http://www.tagmytaxi.com/features.html   
 
 
-###Software Development Methodology###
+###Software Development Tools###
 http://jbehave.org/   
 https://cucumber.io/   
 https://www.youtube.com/watch?v=Gx-gHPL1vVg   
