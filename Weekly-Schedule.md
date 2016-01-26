@@ -1,0 +1,12 @@
+**15-22 Jan 2016**
+* Make a case study on taxi aggregator business
+
+**22-25 Jan 2016**
+* Improve upon the case study
+* Make summaries for the books read so far - Practices of an Agile Developer, The Art of Agile Development and User Stories Applied
+
+**25 Jan-1 Feb 2016**
+* Write user stories, create story maps on wiki page
+* Develop release plan - 4 releases over 7 weeks
+* Create weekly schedule page
+* create toolchain page
