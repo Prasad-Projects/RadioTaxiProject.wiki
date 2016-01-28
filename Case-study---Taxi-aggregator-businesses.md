@@ -1,67 +1,54 @@
 # Case study - Taxi aggregator businesses
 
-## A look at taxi booking businesses in India and learnings from an aggregator
-Talking to Iamwire, Jitender Sharma, co-founder, TaxiPixi - a recently launched smartphone based mobile application for radio cabs, discusses the best practices to adopt and the other know-hows to learn while running a taxi aggregation business.
-
-_What is the scope for new players to enter in this market?_
-
-The market does look crowded at first glance. However, only two of the new entrants have achieved any scale or sizeable funding till date. I don’t think that these two companies can capture 100% of the taxi market all across India. So I believe that there is enough scope for all existing players and perhaps a couple of new players as well.
-
-However, I believe any new player, and even the existing players, have to do three things to succeed: one, find a real and sizeable problem to solve; two, create a very strong value proposition; and three, execute brilliantly.
-
-_What according to you is the right business model for a company working in this space?_
-
-Having a right business model is very critical. Meru Cabs, the leader in the asset-owner-operator category has not reported a profit till date. OlaCabs, the leader in the asset-light-operator category, has burned through a lot of cash from its last funding very quickly. Both these companies have done a great job with respect to customer acquisition and service quality but the big question about scaling profitably remains to be answered.
-
-_What are your thoughts on outside funding?_
-
-There are different schools of thoughts on this. Some people feel comfortable raising money on just PPT, others don’t. My approach on external money is: Avoid it for as long as you can and raise as little as you need!
-
-This does not mean that you should not get in front of the investors early on. Ultimately your familiarity and track record will matter a lot. So create a short list of investors that are a good fit and engage in a periodic dialogue by sharing your progress and listening to their feedback and concerns. But take money only when you have everything in place so that you are will be able to utilize the funds quickly and efficiently and deliver the greatest bang for the buck. Otherwise you might end up struggling for the next round.
-
-I also believe that in the early stages you get better ROI on your effort by spending it on building your business rather than chasing VCs. You are still experimenting and tweaking things on a daily basis – and you will be making mistakes. And it is much easier to course-correct when you are not carrying any burden!
-
-_Any recent industry developments others should know about?_
-
-Delhi taxi fares went up by almost 25% in July 2013. It was long overdue and it will help the drivers as well as the consumers, as the older fares were very low and the drivers were not doing their jobs happily. Now with higher margins, the driver will be more encouraged resulting into comparatively better service.
-
-_How according to you, the entry of global players can affect the domestic market?_
-
-It will be very interesting and exciting to be competing with Uber in India. It will also be good for Indian consumers, as it will force the existing players to improve their service quality.
-
-Customers love Uber. They have good technology, they keep experimenting and innovating and they are growing very aggressively. There are also rumors that Uber is trying to raise $200 Million at a valuation of more than $1.5 Billion! But Uber is also facing competition in its home markets from the likes of Lyft – a peer-to-peer car sharing service.
-
-In my opinion, the key challenge for Uber will be the economics of the business in India given the low per KM fares and low margins when compared to cities like San Francisco and New York.
-
-## Emergence of the Shared Economy
+## Emergence of the Shared Economy##
 Uber’s growth over the past five years is an example of a major success in the greater “shared
-economy.” The business model enables companies to
-help consumers find ways to rent rather than own an expensive asset—the “sharing economy” feeds on the preferences for “experiences” over “ownership.” Online service companies utilizing big data driven algorithms allow people to share expensive goods such as cars, rooms, and other household appliances.
-The phrase “shared economy” emerged in the mid-2000s and grew in popularity between 2008 and 2010. In response to the financial crisis and global recession, several companies noticed consumers’ emerging desire to earn money on the side through shared profit models. One of the early leaders and pioneering companies of the shared economy was AirBnB, a technology company with an online platform matching room seekers to homeowners. This consumer-driven peer-to-peer rental market alone was valued at $26 billion. ii However, the success of this new business model attracted a more discerning eye from government regulators worried that this new “collaborative economy” was simply a means of sidestepping regulations, taxes and insurance.
+economy.” The business model enables companies to help consumers find ways to rent rather than own an expensive asset—the “sharing economy” feeds on the preferences for “experiences” over “ownership.” Online service companies utilizing big data driven algorithms allow people to share expensive goods such as cars, rooms, and other household appliances.
+The phrase “shared economy” emerged in the mid-2000s and grew in popularity between 2008 and 2010. In response to the financial crisis and global recession, several companies noticed consumers’ emerging desire to earn money on the side through shared profit models. One of the early leaders and pioneering companies of the shared economy was AirBnB, a technology company with an online platform matching room seekers to homeowners. This consumer-driven peer-to-peer rental market alone was valued at $26 billion. However, the success of this new business model attracted a more discerning eye from government regulators worried that this new “collaborative economy” was simply a means of sidestepping regulations, taxes and insurance.
 
-## Are the businesses profitable?
-With its scorching pace of growth, the Indian car rental services market is valued at $6-9 billion (₹36,000-₹54,000 crore). And private equity investors have been pumping billions of dollars into the segment.
-But surprisingly, none of them are profitable ventures. Meru, which began in Mumbai in 2006, is expected to book profits when it reports its FY14 numbers. And while Carzonrent is profitable on a consolidated basis (it also offers services such as self-drive, outstation and international cab services), it is not known if Easy Cabs is profitable on a standalone basis.
-The radio taxi operators argue that since they are in expansion mode, it is not yet time to book profits. “We are actually building for the future. We are expanding fast and going deeper into existing cities,” says Bhavish Aggarwal, co-founder and CEO at Olacabs.com, the online marketplace for car rentals, run by Mumbai-based ANI Technologies. His company has so far received three rounds of funding, the latest being ₹250 crore raised this July.
-For Meru, profitability has been elusive since it opted for the capital-intensive ‘own-the-fleet’ model. That meant the company would buy the car and give it out to drivers while handling the vehicle’s maintenance and upkeep. In return, drivers paid it ₹1,200 per day, keeping the rest of the day’s earnings.
 
-## Two business models
+## Two business models##
+Having a right business model is very critical. Meru Cabs, the leader in the asset-owner-operator (own-the-fleet) category has not reported a profit till date. That meant the company would buy the car and give it out to drivers while handling the vehicle’s maintenance and upkeep. In return, drivers paid it ₹1,200 per day, keeping the rest of the day’s earnings.
 Meru now has two types of attached cars – one fully belongs to the driver (used in Meru plus and the Genie model, which offers hatchbacks). “In this model, the driver gives us a share of the total business we give him,” says Pahwa. In the second model, Meru buys cars for drivers who can’t afford it. Drivers pay a subscription of ₹700 a day and ₹500 a day for the EMI. “Here, they become owners after four years. The benefit of this model is that there is full commitment by the drivers,” he adds. And it also brings down the company’s costs.
-Ola’s Agarwal says they work with car manufacturers to negotiate lower rates for drivers who want to buy cars. “We also have deep ties with NBFCs and banks for finance, with insurance players and with second-hand sellers so drivers can become entrepreneurs.”
-Alongside, operators reduce the burden on their own balance sheets. Newer companies such as Olacabs and TaxiForSure don’t own any cars at all. That means they are asset-light, require less capital, and don’t have to bother about maintenance and the insurance on a huge fleet of cars.
-“We don’t buy the car. We enable drivers to become entrepreneurs, but we invest substantially in delivering a good customer experience,” says Ola’s Aggarwal.
+
+OlaCabs, the leader in the asset-light-operator category, has burned through a lot of cash from its last funding very quickly. Newer companies such as Olacabs and TaxiForSure don’t own any cars at all. That means they are asset-light, require less capital, and don’t have to bother about maintenance and the insurance on a huge fleet of cars.
+“We don’t buy the car. We enable drivers to become entrepreneurs, but we invest substantially in delivering a good customer experience,” says Ola’s Aggarwal. Ola’s Agarwal says they work with car manufacturers to negotiate lower rates for drivers who want to buy cars. “We also have deep ties with NBFCs and banks for finance, with insurance players and with second-hand sellers so drivers can become entrepreneurs.”
 And that is also the business premise of Uber. “Drivers are our partners. We get them technology. Each partner has flexible hours and can choose to work for two hours or full-time. We let drivers decide how many hours they spend on the system,” says Gagan Bhatia, general manager at Uber Technologies.
-## Working of Uber
+
+
+Both Meru and Ola have done a great job with respect to customer acquisition and service quality but the big question about scaling profitably remains to be answered.
+(NOTE: From this paragraph only asset-owner-operator and asset-light-operator categories need to be defined clearly.)
+
+But Uber is also facing competition in its home markets from the likes of Lyft – a peer-to-peer car sharing service.
+(NOTE: another potential business model from Lyft)
+
+
+
+
+
+
+
+Delhi taxi fares went up by almost 25% in July 2013....Now with higher margins, the driver will be more encouraged resulting into comparatively better service.
+(NOTE: only lesson to be drawn from this is a provision in the software to revise the fares and propagate these revised fares to all the stakeholders; a way to capture the service quality on the software)
+
+
+
+
+
+
+
+## Working of Uber##
 Uber is a technology company that offers a free software platform available on a mobile device for those wishing to request a ride. At its core, Uber seeks to match passengers to drivers. The platform is able to track a user’s GPS coordinates, even if the user does not know where the person is, and within minutes, an Uber driver will arrive. The user is able to track the arrival of her ride, and receives a text message confirming when the Uber driver is arriving. From the driver’s end, the driver is able to hit a button on his own app that says “Arriving Now” which sends the text message. The driver is never given the user’s phone number directly, but is able to contact the user if he is unable to find the user. UberX typically costs less than a normal taxi in most markets. However, in times of high demand, like New Year’s Eve and snowstorms, “surge pricing” kicks in, and rates become anywhere from 1.5 – 8 times as high.
 
-### Broadening footprint
+### Broadening footprint###
 The Uber operation in each city is treated as an individual start-up and is initially managed by a three-member team. Their aim is to continually shorten the amount of time a driver on Uber’s network takes to reach a customer.
 In India, Uber offers the Uber Black standard service in all six cities, while the low-cost UberX and more expensive Uber SUV are only in a few. Tariffs vary by city. Bangalore, for instance, has a minimum fare of ₹125 and a per-km fare of ₹15 with UberX and a minimum fare of ₹200 and a per-km fare of ₹18 with the UberBlack. Canceling a ride request will cost you ₹100 and ₹150, respectively.
 Uber cabs can be booked only through its app. Indeed, the company gauges the readiness of a city for its services on the basis of app downloads.
 You can use the map on the Uber app to point out your location and it will tell you where the closest driver is (or the ETA). 
 
-### Cashless payment
+### Cashless payment###
 Uber payments in India are made exclusively through credit cards — the app stores your card details when you sign in and charges you for every ride or cancellation, making the ride itself a cashless transaction.
+(NOTE: Some platforms also allow cash payment on arrival at destination. Remember that we are building a domain model for Radiotaxis; we are not mimicking Uber in the software).
+
 Riders use a five-star system to rate drivers. You can share the ride with a friend and split the fare. You can also let friends track the car online so they know where you are.
 Recently, Meru Cabs, Easy Cabs and Mega Cabs wrote to the RBI complaining about Uber’s payment system, which involves dollars in what is essentially a transaction between Indians on Indian soil.
 Uber uses an international payment gateway to charge a customer (converting the rupees to dollars), routes the transaction through tax-friendly Netherlands and then converts 80 per cent back to rupees to pay into the driver’s account. (Uber charges the driver a 20 per cent commission on each ride.) This, they say, amounts to violation of foreign exchange rules.
