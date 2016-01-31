@@ -1,5 +1,5 @@
 # Practices of an Agile developer
-The work ethics described in the initial part of the book is useful for any individual/team working on a project. Agile development described in the book is something every major company uses today. Keeping up with changing requirements, working closely with customers are the qualities an agile team needs to have. Another important factor is having consistent releases/iterations and keeping the software free of bugs.
+The book describes some work ethics and practices which are useful for any team working on a project. Agile development described in the book is something every major company uses today. The book also teaches making software that can Keep up with changing requirements and working closely with customers. Having consistent releases and keeping the software free of bugs is also an important lesson to learn from the book.
 
 The first chapter describes the Agile process and teh Agile Manifesto, how and why it came to be created. The second chapter lays out different work ethics and practices you need to follow to work with agile teams.
 
