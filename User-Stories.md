@@ -2,7 +2,7 @@
 
 ##Customer:
 * A user can register and log in.
-* A user can enter his pick up location.
+* A user can enter his pick up and drop off locations.
 * A user can get a rough estimate of the fare.
 * A user can choose among the various types of available cabs.
 * A user can make the payment through payment gateway.
