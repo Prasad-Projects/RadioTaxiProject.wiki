@@ -9,4 +9,8 @@
 * Write user stories, create story maps on wiki page
 * Develop release plan - 4 releases over 7 weeks
 * Create weekly schedule page
-* create toolchain page
+* Create toolchain page
+* Improve taxi aggregator case study, book summaries
+
+**1 Feb-8 Feb 2016**
+* Work on Release 1
