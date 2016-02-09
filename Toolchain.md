@@ -5,6 +5,9 @@
 * [Eclipse](http://www.eclipse.org/downloads/)
 * [M2Eclipse](http://www.eclipse.org/m2e/) - Apache Maven plugin for Eclipse
 
+### Apache Maven
+* [Setup instructions](https://github.com/Akamoha/OOP-Resources/blob/master/README.md#6-maven)
+
 ### Amazon AWS EC2
 * Set up Amazon AWS EC2 instance (free tier) for hosting the application. Useful links on setting up an instance -
     * http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html
