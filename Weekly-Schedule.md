@@ -14,3 +14,9 @@
 
 **1 Feb-8 Feb 2016**
 * Work on Release 1
+    * Completed user and driver login front-ends
+* Set up Amazon AWS EC2 instance
+
+**9 Feb-15 Feb 2016**
+* Complete Release 1
+* Set up and integrate Jenkins
