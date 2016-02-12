@@ -1,35 +1,38 @@
 #Tools required for the project
 
 ##Server Side
-### Eclipse
 * [Eclipse](http://www.eclipse.org/downloads/)
-* [M2Eclipse](http://www.eclipse.org/m2e/) - Apache Maven plugin for Eclipse
+    * [M2Eclipse](http://www.eclipse.org/m2e/) - Apache Maven plugin for Eclipse
 
-### Apache Maven
-* [Setup instructions](https://github.com/Akamoha/OOP-Resources/blob/master/README.md#6-maven)
+* Apache Maven
+    * [Setup instructions](https://github.com/Akamoha/OOP-Resources/blob/master/README.md#6-maven)
 
-### Amazon AWS EC2
-* Set up Amazon AWS EC2 instance (free tier) for hosting the application. Useful links on setting up an instance -
-    * http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html
-    * http://docs.aws.amazon.com/awsconsolehelpdocs/latest/gsg/getting-started.html
-    * http://docs.aws.amazon.com/gettingstarted/latest/wah-linux/getting-started-application-server.html
-    * http://docs.aws.amazon.com/AWSEC2/latest/CommandLineReference/Welcome.html
-    * http://docs.aws.amazon.com/cli/latest/reference/ec2/index.html
+* Apache Tomcat
 
-### Jenkins
- * [Setting up a Jenkins build server on EC2](http://markunsworth.com/2012/02/11/setting-up-a-jenkins-build-server-on-ec2/)
+* Amazon AWS EC2
+    * Set up Amazon AWS EC2 instance (free tier) for hosting the application. Useful links on setting up an instance -
+        * http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html
+        * http://docs.aws.amazon.com/awsconsolehelpdocs/latest/gsg/getting-started.html
+        * http://docs.aws.amazon.com/gettingstarted/latest/wah-linux/getting-started-application-server.html
+        * http://docs.aws.amazon.com/AWSEC2/latest/CommandLineReference/Welcome.html
+        * http://docs.aws.amazon.com/cli/latest/reference/ec2/index.html
 
-### Spring
+* Jenkins
+     * [Setting up a Jenkins build server on EC2](http://markunsworth.com/2012/02/11/setting-up-a-jenkins-build-server-on-ec2/)
 
-### Cassandra database
+* Spring
 
-### JUnit4 + EasyMock
+* Cassandra database
 
-### JBehave
+* JUnit4 + EasyMock
+
+* JBehave
 
 ##Client Side
 
-### Materialize CSS framework
-* [Materialize](http://materializecss.com/)
+* [Materialize](http://materializecss.com/) CSS framework
 
-### Backbone.js
+* Backbone.js
+
+* Google Maps JavaScript API
+    * [Documentation](https://developers.google.com/maps/documentation/javascript/)
