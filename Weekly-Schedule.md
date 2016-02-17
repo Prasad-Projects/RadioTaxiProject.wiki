@@ -17,6 +17,8 @@
     * Completed user and driver login front-ends
 * Set up Amazon AWS EC2 instance
 
-**9 Feb-15 Feb 2016**
+**9 Feb-18 Feb 2016**
 * Complete Release 1
-* Set up and integrate Jenkins
+* Set up CI-CD
+* Create wiki sidebar
+* Links to app on wiki page
