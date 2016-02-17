@@ -4,11 +4,10 @@
 * [Eclipse](http://www.eclipse.org/downloads/)
     * [M2Eclipse](http://www.eclipse.org/m2e/) - Apache Maven plugin for Eclipse
 
-* Apache Maven 3.3.3
-    * [Installation on Amazon AMI](https://gist.github.com/sebsto/19b99f1fa1f32cae5d00)
-    * [Alternate installation instructions](https://github.com/Akamoha/OOP-Resources/blob/master/README.md#6-maven)
+* [Apache Maven](http://maven.apache.org/download.cgi)
+    * [Installation](http://maven.apache.org/install.html)
 
-* Apache Tomcat 7.0.67
+* Apache Tomcat
     * https://help.ubuntu.com/lts/serverguide/tomcat.html
 
 * Amazon AWS EC2
