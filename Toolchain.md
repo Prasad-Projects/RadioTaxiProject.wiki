@@ -1,6 +1,10 @@
 #Tools required for the project
 
 ##Server Side
+
+* Java 8
+    * http://serverfault.com/questions/664643/how-can-i-upgrade-to-java-1-8-on-an-amazon-linux-server
+
 * [Eclipse](http://www.eclipse.org/downloads/)
     * [M2Eclipse](http://www.eclipse.org/m2e/) - Apache Maven plugin for Eclipse
 
@@ -8,7 +12,10 @@
     * [Installation](http://maven.apache.org/install.html)
 
 * Apache Tomcat
+    * http://in4ray.blogspot.in/2012/04/install-tomcat-7-on-amazon-linux.html
     * https://help.ubuntu.com/lts/serverguide/tomcat.html
+    * http://www.mkyong.com/tomcat/tomcat-default-administrator-password/
+    * https://www.mulesoft.com/tcat/understanding-apache-tomcat
 
 * Amazon AWS EC2
     * Set up Amazon AWS EC2 instance (free tier) for hosting the application. Useful links on setting up an instance -
@@ -17,6 +24,7 @@
         * http://docs.aws.amazon.com/gettingstarted/latest/wah-linux/getting-started-application-server.html
         * http://docs.aws.amazon.com/AWSEC2/latest/CommandLineReference/Welcome.html
         * http://docs.aws.amazon.com/cli/latest/reference/ec2/index.html
+    * [Tips for Securing EC2 Instance](http://developer.amazonwebservices.com/connect/entry.jspa?externalID=1233)
 
 * Jenkins
     * [RedHat Repository for Jenkins](http://pkg.jenkins-ci.org/redhat/)
@@ -29,6 +37,7 @@
 
 * Apache Cassandra
     * Installation instructions -
+        * http://docs.datastax.com/en/cassandra/3.x/cassandra/install/installRHEL.html
         * https://www.digitalocean.com/community/tutorials/how-to-install-cassandra-and-run-a-single-node-cluster-on-a-ubuntu-vps
         * http://wiki.apache.org/cassandra/GettingStarted
 
