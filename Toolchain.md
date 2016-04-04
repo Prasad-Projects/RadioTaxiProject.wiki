@@ -40,6 +40,8 @@
         * http://docs.datastax.com/en/cassandra/3.x/cassandra/install/installRHEL.html
         * https://www.digitalocean.com/community/tutorials/how-to-install-cassandra-and-run-a-single-node-cluster-on-a-ubuntu-vps
         * http://wiki.apache.org/cassandra/GettingStarted
+    * [Starting and Stopping Cassandra](https://docs.datastax.com/en/cassandra/2.0/cassandra/reference/referenceStartStopTOC.html)
+    * [cassandra.yaml configuration file](https://docs.datastax.com/en/cassandra/1.2/cassandra/configuration/configCassandra_yaml_r.html)
 
 * JUnit4 + EasyMock
 
