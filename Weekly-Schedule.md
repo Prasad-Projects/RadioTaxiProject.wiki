@@ -26,5 +26,11 @@
 **27 Feb-14 Mar 2016**
 * Work on Release 2
 
-**14 Mar-4 Apr 2016**
+**14 Mar-22 Mar 2016**
 * Work on Release 3
+
+**23 Mar-3 Apr 2016**
+* Modifications to Release 1 after code review
+
+**4 Apr-8 Apr 2016**
+* Prepare Release 2 for code review
