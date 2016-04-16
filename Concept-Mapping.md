@@ -7,11 +7,12 @@
 * Database
 * HTML/CSS
 * JSP
+* Webapp
+* Annotations
 
 ##Release 2:
 * Class Diagram
 * Package Diagram
-* Webapp
 * Exceptions
 * Unit Testing
 
