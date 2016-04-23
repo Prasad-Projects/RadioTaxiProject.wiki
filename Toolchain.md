@@ -10,6 +10,7 @@
 
 * [Apache Maven](http://maven.apache.org/download.cgi)
     * [Installation](http://maven.apache.org/install.html)
+    * [Maven Model] (http://maven.apache.org/ref/3.3.9/maven-model/maven.html)
 
 * Apache Tomcat
     * http://in4ray.blogspot.in/2012/04/install-tomcat-7-on-amazon-linux.html
@@ -33,8 +34,6 @@
     * [GitHub Plugin](https://wiki.jenkins-ci.org/display/JENKINS/GitHub+Plugin)
     * [Embeddable Build Status Plugin](https://wiki.jenkins-ci.org/display/JENKINS/Embeddable+Build+Status+Plugin)
 
-* Spring
-
 * Apache Cassandra
     * Installation instructions -
         * http://docs.datastax.com/en/cassandra/3.x/cassandra/install/installRHEL.html
@@ -44,6 +43,8 @@
     * [cassandra.yaml configuration file](https://docs.datastax.com/en/cassandra/1.2/cassandra/configuration/configCassandra_yaml_r.html)
 
 * JUnit4 + EasyMock
+    * [JUnit Maven repository] (http://mvnrepository.com/artifact/junit/junit)
+    * http://stackoverflow.com/questions/15029634/maven-doesnt-find-org-junit-even-though-its-in-the-dependencies
 
 * JBehave
 
