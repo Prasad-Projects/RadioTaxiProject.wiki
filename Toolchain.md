@@ -3,7 +3,8 @@
 ##Server Side
 
 * Java 8
-    * http://serverfault.com/questions/664643/how-can-i-upgrade-to-java-1-8-on-an-amazon-linux-server
+    * [Install Java 8 in Ubuntu](http://www.webupd8.org/2014/03/how-to-install-oracle-java-8-in-debian.html)
+    * [Install Java 8 on Amazon AWS](http://serverfault.com/questions/664643/how-can-i-upgrade-to-java-1-8-on-an-amazon-linux-server)
 
 * [Eclipse](http://www.eclipse.org/)
     * [Download](http://www.eclipse.org/downloads/)
@@ -12,7 +13,6 @@
     * [Installation](http://maven.apache.org/install.html)
     * [M2Eclipse - Apache Maven plugin for Eclipse](http://www.eclipse.org/m2e/)
         * [Installation instructions](https://github.com/Akamoha/OOP-Resources#6-maven)
-    * [Maven Model] (http://maven.apache.org/ref/3.3.9/maven-model/maven.html)
 
 * [Apache Tomcat](http://tomcat.apache.org/)
     * [Tomcat as a service installation and configuration on Ubuntu](https://help.ubuntu.com/lts/serverguide/tomcat.html)
@@ -50,6 +50,7 @@
     * [DataStax Java Driver For Apache Cassandra](http://mvnrepository.com/artifact/com.datastax.cassandra/cassandra-driver-core/3.0.0) - Include this in your _pom.xml_ file.
         * [Java driver dependencies](http://docs.datastax.com/en/latest-java-driver/java-driver/reference/settingUpJavaProgEnv_r.html) - Search for listed dependencies on http://mvnrepository.com/ and add them to _pom.xml_
     * [Uninstalling Cassandra](http://docs.datastax.com/en/cassandra/3.x/cassandra/install/installRemove.html)
+
 * JUnit4 + EasyMock
     * [JUnit Maven repository] (http://mvnrepository.com/artifact/junit/junit)
     * http://stackoverflow.com/questions/15029634/maven-doesnt-find-org-junit-even-though-its-in-the-dependencies
