@@ -5,11 +5,13 @@
 * Java 8
     * http://serverfault.com/questions/664643/how-can-i-upgrade-to-java-1-8-on-an-amazon-linux-server
 
-* [Eclipse](http://www.eclipse.org/downloads/)
-    * [M2Eclipse](http://www.eclipse.org/m2e/) - Apache Maven plugin for Eclipse
+* [Eclipse](http://www.eclipse.org/)
+    * [Download](http://www.eclipse.org/downloads/)
 
 * [Apache Maven](http://maven.apache.org/download.cgi)
     * [Installation](http://maven.apache.org/install.html)
+    * [M2Eclipse - Apache Maven plugin for Eclipse](http://www.eclipse.org/m2e/)
+        * [Installation instructions](https://github.com/Akamoha/OOP-Resources#6-maven)
     * [Maven Model] (http://maven.apache.org/ref/3.3.9/maven-model/maven.html)
 
 * Apache Tomcat
@@ -34,14 +36,17 @@
     * [GitHub Plugin](https://wiki.jenkins-ci.org/display/JENKINS/GitHub+Plugin)
     * [Embeddable Build Status Plugin](https://wiki.jenkins-ci.org/display/JENKINS/Embeddable+Build+Status+Plugin)
 
-* Apache Cassandra
+* [Apache Cassandra](http://cassandra.apache.org/)
     * Installation instructions -
-        * http://docs.datastax.com/en/cassandra/3.x/cassandra/install/installRHEL.html
-        * https://www.digitalocean.com/community/tutorials/how-to-install-cassandra-and-run-a-single-node-cluster-on-a-ubuntu-vps
-        * http://wiki.apache.org/cassandra/GettingStarted
-    * [Starting and Stopping Cassandra](https://docs.datastax.com/en/cassandra/2.0/cassandra/reference/referenceStartStopTOC.html)
+        * [As a stand-alone process](https://www.digitalocean.com/community/tutorials/how-to-install-cassandra-and-run-a-single-node-cluster-on-a-ubuntu-vps)
+        * [As a service on Debian-based systems (Ubuntu, Linux Mint, etc.)](http://wiki.apache.org/cassandra/DebianPackaging)
+        * [As a service on RHEL-based systems (Red Hat, Fedora, etc.)](http://docs.datastax.com/en/cassandra/3.x/cassandra/install/installRHEL.html)
+        * [Getting Started](http://wiki.apache.org/cassandra/GettingStarted)
+    * [Documentation](http://www.planetcassandra.org/apache-cassandra-documentation/)
+    * [Starting and Stopping Cassandra](https://docs.datastax.com/en/cassandra/2.1/cassandra/reference/referenceStartStopTOC.html)
+    * [Starting and Stopping Cassandra on Windows](https://docs.datastax.com/en/cassandra_win/3.0/cassandra/initialize/referenceStartStopWin.html)
     * [cassandra.yaml configuration file](https://docs.datastax.com/en/cassandra/1.2/cassandra/configuration/configCassandra_yaml_r.html)
-
+    * [Uninstalling Cassandra](http://docs.datastax.com/en/cassandra/3.x/cassandra/install/installRemove.html)
 * JUnit4 + EasyMock
     * [JUnit Maven repository] (http://mvnrepository.com/artifact/junit/junit)
     * http://stackoverflow.com/questions/15029634/maven-doesnt-find-org-junit-even-though-its-in-the-dependencies
