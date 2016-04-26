@@ -37,15 +37,17 @@
     * [Embeddable Build Status Plugin](https://wiki.jenkins-ci.org/display/JENKINS/Embeddable+Build+Status+Plugin)
 
 * [Apache Cassandra](http://cassandra.apache.org/)
+    * NOTE - Download the tick-tock
     * Installation instructions -
         * [As a stand-alone process](https://www.digitalocean.com/community/tutorials/how-to-install-cassandra-and-run-a-single-node-cluster-on-a-ubuntu-vps)
-        * [As a service on Debian-based systems (Ubuntu, Linux Mint, etc.)](http://wiki.apache.org/cassandra/DebianPackaging)
+        * [As a service on Debian-based systems (Ubuntu, Linux Mint, etc.)](http://docs.datastax.com/en/cassandra/3.x/cassandra/install/installDeb.html)
         * [As a service on RHEL-based systems (Red Hat, Fedora, etc.)](http://docs.datastax.com/en/cassandra/3.x/cassandra/install/installRHEL.html)
         * [Getting Started](http://wiki.apache.org/cassandra/GettingStarted)
-    * [Documentation](http://www.planetcassandra.org/apache-cassandra-documentation/)
     * [Starting and Stopping Cassandra](https://docs.datastax.com/en/cassandra/2.1/cassandra/reference/referenceStartStopTOC.html)
     * [Starting and Stopping Cassandra on Windows](https://docs.datastax.com/en/cassandra_win/3.0/cassandra/initialize/referenceStartStopWin.html)
     * [cassandra.yaml configuration file](https://docs.datastax.com/en/cassandra/1.2/cassandra/configuration/configCassandra_yaml_r.html)
+    * [DataStax Java Driver For Apache Cassandra](http://mvnrepository.com/artifact/com.datastax.cassandra/cassandra-driver-core/3.0.0) - Include this in your _pom.xml_ file.
+        * [Java driver dependencies](http://docs.datastax.com/en/latest-java-driver/java-driver/reference/settingUpJavaProgEnv_r.html) - Search for listed dependencies on http://mvnrepository.com/ and add them to _pom.xml_
     * [Uninstalling Cassandra](http://docs.datastax.com/en/cassandra/3.x/cassandra/install/installRemove.html)
 * JUnit4 + EasyMock
     * [JUnit Maven repository] (http://mvnrepository.com/artifact/junit/junit)
