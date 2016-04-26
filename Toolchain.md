@@ -14,11 +14,11 @@
         * [Installation instructions](https://github.com/Akamoha/OOP-Resources#6-maven)
     * [Maven Model] (http://maven.apache.org/ref/3.3.9/maven-model/maven.html)
 
-* Apache Tomcat
-    * http://in4ray.blogspot.in/2012/04/install-tomcat-7-on-amazon-linux.html
-    * https://help.ubuntu.com/lts/serverguide/tomcat.html
-    * http://www.mkyong.com/tomcat/tomcat-default-administrator-password/
-    * https://www.mulesoft.com/tcat/understanding-apache-tomcat
+* [Apache Tomcat](http://tomcat.apache.org/)
+    * [Tomcat as a service installation and configuration on Ubuntu](https://help.ubuntu.com/lts/serverguide/tomcat.html)
+    * [Tomcat as a stand-alone process installation on Linux] (https://www.mulesoft.com/tcat/tomcat-linux)
+    * [Tomcat installation on Amazon AWS](http://in4ray.blogspot.in/2012/04/install-tomcat-7-on-amazon-linux.html)
+    * [Set default administrator password for Tomcat Manager](http://www.mkyong.com/tomcat/tomcat-default-administrator-password/)
 
 * Amazon AWS EC2
     * Set up Amazon AWS EC2 instance (free tier) for hosting the application. Useful links on setting up an instance -
@@ -43,6 +43,7 @@
         * [As a service on Debian-based systems (Ubuntu, Linux Mint, etc.)](http://docs.datastax.com/en/cassandra/3.x/cassandra/install/installDeb.html)
         * [As a service on RHEL-based systems (Red Hat, Fedora, etc.)](http://docs.datastax.com/en/cassandra/3.x/cassandra/install/installRHEL.html)
         * [Getting Started](http://wiki.apache.org/cassandra/GettingStarted)
+    * [What ports does Cassandra use?](https://wiki.apache.org/cassandra/FAQ#ports) - Some of these ports are configurable via _$CASSANDRA_HOME/conf/cassandra.yaml_ file.
     * [Starting and Stopping Cassandra](https://docs.datastax.com/en/cassandra/2.1/cassandra/reference/referenceStartStopTOC.html)
     * [Starting and Stopping Cassandra on Windows](https://docs.datastax.com/en/cassandra_win/3.0/cassandra/initialize/referenceStartStopWin.html)
     * [cassandra.yaml configuration file](https://docs.datastax.com/en/cassandra/1.2/cassandra/configuration/configCassandra_yaml_r.html)
