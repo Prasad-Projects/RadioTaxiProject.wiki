@@ -1,9 +1,7 @@
 NOTE: See Toolchain page for download and installation instructions
 ### Release 1
-* Apache Cassandra
-    * See Toolchain page for installation and setup instructions
+* **Apache Cassandra**
     * [Cassandra FAQ](https://wiki.apache.org/cassandra/FAQ)
-    * [What ports does Cassandra use?](https://wiki.apache.org/cassandra/FAQ#ports) - Some of these ports are configurable via $CASSANDRA_HOME/conf/cassandra.yaml file.
     * [Cassandra tutorial](http://www.tutorialspoint.com/cassandra/index.htm)
     * [Documentation](http://www.planetcassandra.org/apache-cassandra-documentation/)
     * [Cassandra CQL documentation](http://docs.datastax.com/en/cql/3.3/cql/cqlIntro.html)
@@ -13,3 +11,5 @@ NOTE: See Toolchain page for download and installation instructions
         * [CQL data types to Java types](http://docs.datastax.com/en/latest-java-driver/java-driver/reference/javaClass2Cql3Datatypes.html)            
         * [Using parameterized statements](http://docs.datastax.com/en/latest-java-driver/java-driver/jd-faq.html)        
     * [Use prepared statements](http://stackoverflow.com/a/31336145/2709929)
+* **Apache Tomcat**
+    * https://www.mulesoft.com/tcat/understanding-apache-tomcat
