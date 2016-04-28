@@ -9,4 +9,48 @@
 * Click on No servers are available. Click this link to create a new server...
 * Click Tomcat v8.0 Server and Next
 ![](http://cdn3.crunchify.com/wp-content/uploads/2015/01/Add-tomcat-server-8-to-Eclipse.png)
+* Select Apache installation Directory and click Finish. 
+![](http://cdn3.crunchify.com/wp-content/uploads/2015/01/Eclipse-New-Server-Addition-Dialogue.png)
+* Now right click on Server and click Start. 
+![](http://cdn.crunchify.com/wp-content/uploads/2015/01/Start-Tomcat-in-Eclipse-Environment.png)
+* It should be up and running on port 8080 and you could visit default page using URL: http://localhost:8080/
 
+# Install Maven into Eclipse as Embed Program
+* Go to help and click on Install New Software   
+![](http://o7planning.org/web/fe/default/en/document/5189/image-provider?type=i&imageId=5317)
+* Click on Add and enter:   
+Name: m2e   
+Location: http://download.eclipse.org/technology/m2e/releases
+* Select Maven Installation for Eclipse and install it
+![](http://o7planning.org/web/fe/default/en/document/5189/image-provider?type=i&imageId=1060028)
+
+#Installing Maven in Ubuntu
+* Run command `sudo apt-get install maven` , to install the latest Apache Maven.
+* Run command `mvn -version` to verify your installation.
+* You can build your project by executing the command `mvn clean package` inside your project directory.
+
+# Using Git (a source code management (SCM) system)
+* Run the command `sudo apt-get install git-all` to install the latest Git.
+* To reate a new directory, open it and perform a `git init` to create a new git repository.
+* To create a working copy of a local repository , execute the command `git clone /path/to/repository`, when using a remote server, your command will be `git clone username@host:/path/to/repository`
+* To propose changes (add it to the Index) use, `git add <filename>` or `git add *` (to add all files).
+* This is the first step in the basic git workflow. 
+* To actually commit these changes use `git commit -m "Commit message"`
+* Now the file is committed to the HEAD, but not in your remote repository yet.
+* Your changes are now in the HEAD of your local working copy. To send those changes to your remote repository, execute `git push origin master`. (Change master to whatever branch you want to push your changes to. )
+* If you have not cloned an existing repository and want to connect your repository to a remote server, you need to add it with `git remote add origin <server>`.
+
+##Branching
+* Branches are used to develop features isolated from each other. The master branch is the "default" branch when you create a repository. Use other branches for development and merge them back to the master branch upon completion.
+* Create a new branch named "feature_x" and switch to it using `git checkout -b feature_x`.
+* To switch back to master use `git checkout master`
+* TO delete the branch again use `git branch -d feature_x`.
+* A branch is not available to others unless you push the branch to your remote repository using `git push origin <branch>`.
+
+###Update & Merge
+* To update your local repository to the newest commit, execute `git pull` in your working directory to fetch and merge remote changes.
+* To merge another branch into your active branch (e.g. master), use `git merge <branch>`. In both cases git tries to auto-merge changes. Unfortunately, this is not always possible and results in conflicts. You are responsible to merge those conflicts manually by editing the files shown by git. After changing, you need to mark them as merged with `git add <filename>` before merging changes, you can also preview them by using
+`git diff <source_branch> <target_branch>`.
+
+
+* For details tutorials on using git use [this](http://rogerdudler.github.io/git-guide/) link
