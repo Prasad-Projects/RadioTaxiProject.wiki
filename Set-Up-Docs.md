@@ -1,3 +1,13 @@
+#Installing java
+* check if Java is not already installed using `java -version`. If it returns "The program java can be found in the following packages", Java hasn't been installed yet.
+* Execute the following command to install java:
+`sudo add-apt-repository ppa:webupd8team/java
+sudo apt-get update
+sudo apt-get install oracle-java8-installer`
+
+*Setting Java environment variables:
+To automatically set up the Java 8 environment variables, you can install the following package: `sudo apt-get install oracle-java8-set-default`
+
 #Setting up Eclipse
 * Download Eclipse IDE for Java EE Developers, since it already contains most of the plugins required for web development. [Download link](http://www.eclipse.org/downloads/)
 
@@ -14,6 +24,9 @@
 * Now right click on Server and click Start. 
 ![](http://cdn.crunchify.com/wp-content/uploads/2015/01/Start-Tomcat-in-Eclipse-Environment.png)
 * It should be up and running on port 8080 and you could visit default page using URL: http://localhost:8080/
+
+#Using Apache Tomcat from terminal
+
 
 # Install Maven into Eclipse as Embed Program
 * Go to help and click on Install New Software   
