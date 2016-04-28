@@ -52,5 +52,4 @@ Location: http://download.eclipse.org/technology/m2e/releases
 * To merge another branch into your active branch (e.g. master), use `git merge <branch>`. In both cases git tries to auto-merge changes. Unfortunately, this is not always possible and results in conflicts. You are responsible to merge those conflicts manually by editing the files shown by git. After changing, you need to mark them as merged with `git add <filename>` before merging changes, you can also preview them by using
 `git diff <source_branch> <target_branch>`.
 
-
-* For details tutorials on using git use [this](http://rogerdudler.github.io/git-guide/) link
+* For detailed tutorials on using git use [this](http://rogerdudler.github.io/git-guide/) link.
