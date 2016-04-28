@@ -18,7 +18,7 @@
 | User Story        | Difficulty           | Release  | Post-facto Difficulty|
 | ------------- |:-------------:|:-----:|:---:|
 | A driver can register and log in.| 0.5 | 1 | 1 |
-| A driver can view available customers and make selection.|1|1| 1 |
+| A driver can view available customers and make selection.|1|1| 0.5 |
 | A driver can contact the customer.| 1 |  4 |  |
 | A driver can submit his feedback on user.| 0.5  | 3 | |
 
