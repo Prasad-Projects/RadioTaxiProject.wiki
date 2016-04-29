@@ -70,6 +70,40 @@ Location: http://download.eclipse.org/technology/m2e/releases
 * Run command `mvn -version` to verify your installation.
 * You can build your project by executing the command `mvn clean package` inside your project directory.
 
+#Installing and setting up Jenkins
+##Installing Jenkins
+* Before we can install Jenkins, we have to add the key and source list to apt. This is done in 2 steps, first we'll add the key.  
+`wget -q -O - http://pkg.jenkins-ci.org/debian/jenkins-ci.org.key | apt-key add -`  
+Secondly, we'll create a sources list for Jenkins.  
+`echo deb http://pkg.jenkins-ci.org/debian binary/ > /etc/apt/sources.list.d/jenkins.list`  
+Now, we only have to update apt's cache before we can install Jenkins.  
+`apt-get update`  
+As the cache has been updated we can proceed installing Jenkins. Note that Jenkins has a big bunch of dependencies, so it might take a few moments to install them all.  
+`apt-get install jenkins`  
+* Now that you have Jenkins installed on your system, you are in a good position to run Jenkins, but, after a few modifications. Go to http://localhost:8080/jenkins. You need some more configurations.
+Copy the jenkins.war file that you would have recieved after downloading Jenkins. Now you may wander, where is it. Run the whereis command to find where it is  
+![](https://seleniumwithjavapython.files.wordpress.com/2015/06/workspace-1_031.png?w=697&h=393)
+* We find that it is in /usr/share/jenkins. It’s time to go to the corresponding folder and then locate the file.  
+![](https://seleniumwithjavapython.files.wordpress.com/2015/06/workspace-1_032.png?w=706&h=397)
+* Now we need to copy this file to /var/lib/tomcat7/webapps. But there is a catch-
+Ubuntu doesn’t allows simply copy pasting of any files or folders in this case, because these are system program files. So you need to have a workaround. We will use the gksudo command to get superuser access and then copy paste the files.  
+Now gksudo doesn’t comes pre-installed with Linux. So we go ahead and install it too. It is a very light file (~700 KBs).  
+Once we have it installed, we go ahead and run this command  
+`gksudo nautilus`
+* We copy the jenkins.war file from /usr/share/jenkins  to  /var/lib/tomcat7/webapps.
+You’ll see a jenkins folder immediately gets created
+* To change the home directory, use JENKINS_HOME environment variable or set the JENKINS_HOME system property. See Container-specific documentation for more details of how to do this.
+Now you will need to run these three commands
+`cd /usr/share/tomcat7`  
+`sudo mkdir .jenkins`  
+`sudo chown tomcat7:nogroup .jenkins`  
+* Re-start your tomcat7 server with this command  
+`sudo service tomcat7 restart`
+* Once tomcat7 restarts, go ahead and type this in browser `http://localhost:8080/jenkins`. You will see Jenkins start up. It will take some time at first
+![](https://seleniumwithjavapython.files.wordpress.com/2015/06/workspace-1_039.png?w=661&h=373)
+
+* For detailed tutorials on jenkins use [this](https://seleniumwithjavapython.wordpress.com/home/jenkins-installation/) link.
+
 # Using Git (a source code management (SCM) system)
 * Run the command `sudo apt-get install git-all` to install the latest Git.
 * To reate a new directory, open it and perform a `git init` to create a new git repository.
