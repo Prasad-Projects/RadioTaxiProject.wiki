@@ -1,11 +1,11 @@
 #Installing java
 * check if Java is not already installed using `java -version`. If it returns "The program java can be found in the following packages", Java hasn't been installed yet.
-* Execute the following command to install java:
-`sudo add-apt-repository ppa:webupd8team/java
-sudo apt-get update
-sudo apt-get install oracle-java8-installer`
+* Execute the following command to install java(oracle java 8):   
+`sudo add-apt-repository ppa:webupd8team/java`   
+`sudo apt-get update`   
+`sudo apt-get install oracle-java8-installer`  
 
-*Setting Java environment variables:
+* Setting Java environment variables:
 To automatically set up the Java 8 environment variables, you can install the following package: `sudo apt-get install oracle-java8-set-default`
 
 #Setting up Eclipse
@@ -25,8 +25,36 @@ To automatically set up the Java 8 environment variables, you can install the fo
 ![](http://cdn.crunchify.com/wp-content/uploads/2015/01/Start-Tomcat-in-Eclipse-Environment.png)
 * It should be up and running on port 8080 and you could visit default page using URL: http://localhost:8080/
 
-#Using Apache Tomcat from terminal
-
+#Using Apache Tomcat from terminal as standalone service
+* Create a separate, non-root user account set up on your server. Do this by completing steps 1-4 in the [initial server setup](https://www.digitalocean.com/community/tutorials/how-to-install-apache-tomcat-7-on-ubuntu-14-04-via-apt-get) for Ubuntu. We will use the demo user created here for the rest of this tutorial.
+* Update your apt-get package lists:  
+`sudo apt-get update`
+* Run the following command to start the installation:  
+`sudo apt-get install tomcat7`  
+Answer yes at the prompt to install tomcat. This will install Tomcat and its dependencies, such as Java, and it will also create the tomcat7 user. It also starts Tomcat with its default settings.
+* Open the Tomcat7 parameters file:  
+`sudo nano /etc/default/tomcat7`
+Find the JAVA_OPTS line and replace it with the following. Feel free to change the Xmx and MaxPermSize values—these settings affect how much memory Tomcat will use:  
+`JAVA_OPTS="-Djava.security.egd=file:/dev/./urandom -Djava.awt.headless=true -Xmx512m -XX:MaxPermSize=256m -XX:+UseConcMarkSweepGC"`  
+Save and exit.
+* Restart Tomcat with this command:
+`sudo service tomcat7 restart`
+* In order to use the manager webapp add a login to Tomcat server. Do this by editing the tomcat-users.xml file:  
+`sudo nano /etc/tomcat7/tomcat-users.xml`
+Add a user who can access the manager-gui and admin-gui. Do so by defining a user similar to the example below. Be sure to change the username and password to something secure:
+`<tomcat-users>`    
+`    <user username="admin" password="password" roles="manager-gui,admin-gui"/>`  
+`</tomcat-users>`  
+* Save and quit the tomcat-users.xml file. To put our changes into effect, restart the Tomcat service:  
+`sudo service tomcat7 restart`  
+* Now that we've configured an admin user, let's access the web management interface in a web browser:  
+Open in web browser:
+`http://server_IP_address:8080` (generally server_IP_address is localhost)
+You will see something like the following image:  
+![](https://assets.digitalocean.com/blog/Tomcat7_Ubuntu14/3.png)
+* Let's take a look at the Web Application Manager, accessible via the link or `http://server_IP_address:8080/manager`  
+![](https://assets.digitalocean.com/blog/Tomcat7_Ubuntu14/1.png)
+* Your installation of Tomcat is complete! Your are now free to deploy your own webapps!
 
 # Install Maven into Eclipse as Embed Program
 * Go to help and click on Install New Software   
