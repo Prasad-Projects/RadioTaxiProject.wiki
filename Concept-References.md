@@ -1,5 +1,10 @@
-NOTE: See Toolchain page for download and installation instructions
+**NOTE:** See Toolchain page for download and installation instructions
+
 ### Release 1
+
+* **Java and other OOP concepts**
+    * Refer course textbook
+
 * **Apache Cassandra**
     * [Cassandra FAQ](https://wiki.apache.org/cassandra/FAQ)
     * [Cassandra tutorial](http://www.tutorialspoint.com/cassandra/index.htm)
@@ -20,3 +25,33 @@ NOTE: See Toolchain page for download and installation instructions
     * [Introduction to the POM](https://maven.apache.org/guides/introduction/introduction-to-the-pom.html)
     * [Build Lifecycle](https://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html)
     * [Maven Model] (http://maven.apache.org/ref/3.3.9/maven-model/maven.html)
+
+* **HTML/CSS**
+
+    There are numerous other tutorials available. You may use any alternate tutorial which you find helpful
+    * [W3Schools HTML Tutorial](http://www.w3schools.com/html/default.asp)
+    * [W3Schools CSS Tutorial](http://www.w3schools.com/css/default.asp)
+
+* **JSP**
+    * Learning JSP is not necessarily required. JSP-specific code is very minimal and can be easily understood by reading the source code. Also, all JSP code has been phased out in future versions
+    * http://www.tutorialspoint.com/jsp/
+
+### Release 2
+
+* **UML Diagrams**
+    * Refer to UML Distilled by Martin Fowler
+
+* **Unit testing**
+    * Refer to Pragmatic Unit Testing by Andrew Hunt and David Thomas
+    * EasyMock
+        * [Getting started with Java Mock Objects using EasyMock](http://blog.andrewbeacock.com/2008/07/getting-started-with-java-mock-objects.html)
+        * [EasyMock samples](https://github.com/easymock/easymock/tree/master/core/src/samples/java/org/easymock/samples)
+        * [EasyMock 3.4 API](http://easymock.org/api/org/easymock/EasyMock.html)
+        * Testing methods that return void
+            * http://stackoverflow.com/questions/11714159/how-to-test-void-methods-using-easymock
+            * http://stackoverflow.com/questions/22831523/easymock-void-method
+            * http://stackoverflow.com/questions/859031/easymock-void-methods
+
+* **Exceptions**
+    * Refer to course book
+    * [Exception Handling in a Java Web Application](http://stackoverflow.com/questions/2169339/exception-handling-in-a-java-web-application)
