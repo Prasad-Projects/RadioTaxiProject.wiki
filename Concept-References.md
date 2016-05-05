@@ -28,12 +28,13 @@
 
 * **HTML/CSS**
 
-    There are numerous other tutorials available. You may use any alternate tutorial which you find helpful
+    There are numerous other tutorials available. You may use any other tutorial which you find helpful
     * [W3Schools HTML Tutorial](http://www.w3schools.com/html/default.asp)
     * [W3Schools CSS Tutorial](http://www.w3schools.com/css/default.asp)
 
 * **JSP**
-    * Learning JSP is not necessarily required. JSP-specific code is very minimal and can be easily understood by reading the source code. Also, all JSP code has been phased out in future versions
+
+    Learning JSP is not necessarily required. JSP-specific code is very minimal and can be easily understood by reading the source code. Also, all JSP code has been phased out in future versions
     * http://www.tutorialspoint.com/jsp/
 
 ### Release 2
