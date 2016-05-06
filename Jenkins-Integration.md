@@ -4,6 +4,7 @@ This document assumes that you have installed the Jenkins server and it is runni
 ## Configuring Security
 The first thing to do is configuring security for Jenkins. Following steps will instruct to set up a
 basic level of security around your Jenkins server.
+
 1. Go to "Manage Jenkins" on the dashboard and click on Configure Global security.
 2. Check "Enable Security".
 3. In the **Access control** options -
@@ -14,6 +15,7 @@ basic level of security around your Jenkins server.
 ## Installing Plugins
 Jenkins provides many pre-installed plugins however some need to be installed afterwards
 according to project requirements. For this project here is a list of plugins that need to be installed.
+
 1. Deploy to container plugin [plugin id: deploy]
 2. Git plugin (will also install Git client plugin while installing this) [plugin id: git]
 3. Maven integration plugin [plugin id: maven-plugin]
@@ -24,6 +26,7 @@ require restarting server after installation.
 
 ## Configuring System
 To configure Jenkins globally about Maven and git installation follow these instructions below.
+
 1. Go to "Manage Jenkins" and click on "Configure System".
 2. If you want to set any global level you can do so in Global properties.
 3. For **git** make sure that Git installation section has following fields already filled -
@@ -40,6 +43,7 @@ To configure Jenkins globally about Maven and git installation follow these inst
 
 ## Create Project
 Follow these instructions to create a new Maven project to be managed by Jenkins.
+
 1. On the dashboard, click on "New Item".
 2. In the "Item name" check "Maven project" option. This will create the project with and will be shown on dashboard.
 3. Click on the project. Go to "Configure" option on the left panel.
