@@ -52,6 +52,10 @@
             * http://stackoverflow.com/questions/11714159/how-to-test-void-methods-using-easymock
             * http://stackoverflow.com/questions/22831523/easymock-void-method
             * http://stackoverflow.com/questions/859031/easymock-void-methods
+        * PowerMock
+            * [Mocking static methods in Java system classes](https://www.jayway.com/2009/05/17/mocking-static-methods-in-java-system-classes/)
+            * [Mocking static methods](https://github.com/jayway/powermock/wiki/MockStatic)
+            * [Example](https://github.com/jayway/powermock/blob/master/modules/module-test/easymock/junit4-test/src/test/java/samples/junit4/singleton/MockStaticTest.java)
 
 * **Exceptions**
     * Refer to course book
