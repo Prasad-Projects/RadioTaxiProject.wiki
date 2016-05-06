@@ -2,6 +2,4 @@ Welcome to the RadioTaxiProject wiki!
 
 ### Release 1
 
-Hosted at - http://ec2-54-254-225-4.ap-southeast-1.compute.amazonaws.com:7000/RadioTaxiProject-Release-1/
-
-[![Build Status](http://ec2-54-254-225-4.ap-southeast-1.compute.amazonaws.com:8080/buildStatus/icon?job=RadioTaxi-Release-1)](http://ec2-54-254-225-4.ap-southeast-1.compute.amazonaws.com:8080/job/RadioTaxi-Release-1/)
+Hosted at - http://10.1.9.209:8081/RadioTaxi/
