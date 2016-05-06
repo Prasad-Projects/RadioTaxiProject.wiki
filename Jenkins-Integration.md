@@ -78,3 +78,6 @@ credentials everywhere. Also make sure that user _jenkins_ has access to all of 
         1. Change _<userSecurity>_ tag value to false.
         2. Delete _<autorizationStrategy>_ and _<securityRealm>_ tags.
         3. Restart Jenkins. It will be good as new.
+
+## Additional references
+* http://paxcel.net/blog/automation-of-warear-deployment-using-jenkins/
