@@ -1,6 +1,10 @@
 # Jenkins Setup Instructions Document
 This document assumes that you have installed the Jenkins server and it is running at port 9090.
 
+## Bug in Jenkins Deploy Plug-in
+The Jenkins deploy plug-in works a couple of times and then stops deployment. It only copies the war file to tomcat7/webapps directory but fails to start the webapp. The maven tomcat7 deployment plug-in works more reliably. See the instructions at https://github.com/prasadtalasila/PacketAnalyzer/wiki for a way to deploy using maven tomcat7 plugin.
+
+
 ## Configuring Security
 The first thing to do is configuring security for Jenkins. Following steps will instruct to set up a
 basic level of security around your Jenkins server.
@@ -78,6 +82,7 @@ credentials everywhere. Also make sure that user _jenkins_ has access to all of 
         1. Change _<userSecurity>_ tag value to false.
         2. Delete _<autorizationStrategy>_ and _<securityRealm>_ tags.
         3. Restart Jenkins. It will be good as new.
+
 
 ## Additional references
 * http://paxcel.net/blog/automation-of-warear-deployment-using-jenkins/
