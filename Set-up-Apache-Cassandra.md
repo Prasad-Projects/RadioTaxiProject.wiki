@@ -1,4 +1,4 @@
-Once Cassandra has been installed (installation instructions can be found on the _Toolchain_ page), navigate to the cassandra bin directory -
+Once Cassandra has been installed (installation instructions can be found on the _Toolchain_ page), navigate to the Cassandra bin directory -
 
     cd $CASSANDRA_HOME/bin
 
@@ -6,9 +6,9 @@ Copy the `radiotaxi_schema.cql` file to the bin directory. Now execute
 
     source 'radiotaxi_schema.cql'
 
-You can now delete the `.cql` file if the schema has been successfully imported.
+You can now delete the `radiotaxi_schema.cql` file if the schema has been successfully imported.
 
-To set up an admin, run `cqlsh` and execute the following command -
+To set up an admin account, run _cqlsh_ (`sh cqlsh`) and execute the following command -
  
     INSERT INTO admin_list (username, first_name, last_name, password) VALUES ('admin', 'Admin', 'Admin', 'd033e22ae348aeb5660fc2140aec35850c4da997');
 
