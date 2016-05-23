@@ -2,7 +2,7 @@ Once Cassandra has been installed (installation instructions can be found on the
 
     cd $CASSANDRA_HOME/bin
 
-Copy the `radiotaxi_schema.cql` file to the bin directory. Now execute
+Copy the `radiotaxi_schema.cql` file from the local repository to the bin directory. Now execute
 
     source 'radiotaxi_schema.cql'
 
