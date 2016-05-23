@@ -7,3 +7,7 @@ Copy the `radiotaxi_schema.cql` file to the bin directory. Now execute
     source 'radiotaxi_schema.cql'
 
 You can now delete the `.cql` file if the schema has been successfully imported.
+
+To set up an admin, run cqlsh and execute the following command -
+ 
+    INSERT INTO admin_list (username, first_name, last_name, password) VALUES ('admin', 'Admin', 'Admin', 'd033e22ae348aeb5660fc2140aec35850c4da997');
