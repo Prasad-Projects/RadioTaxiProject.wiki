@@ -20,6 +20,16 @@
     * [Tomcat installation on Amazon AWS](http://in4ray.blogspot.in/2012/04/install-tomcat-7-on-amazon-linux.html)
     * [Set default administrator password for Tomcat Manager](http://www.mkyong.com/tomcat/tomcat-default-administrator-password/)
 
+* [Git](https://git-scm.com/downloads)
+    * [Download and install on Linux](https://git-scm.com/download/linux)
+    * [Set Up Git](https://help.github.com/articles/set-up-git/#platform-linux)
+    * [Docs](https://git-scm.com/docs/) - See sections "Basic Snapshotting", "Branching and Merging", "Sharing and Updating Projects", `log`, `diff`
+    * Useful commands -
+        * [Copy commits from one branch to another](http://stackoverflow.com/questions/2474353/how-to-copy-commits-from-one-branch-to-another)
+        * [Undo uncommitted changes](http://stackoverflow.com/questions/14075581/git-undo-all-uncommitted-changes)
+        * [Edit an incorrect commit message](http://stackoverflow.com/questions/179123/edit-an-incorrect-commit-message-in-git)
+        * [See diff between current state and last commit](http://stackoverflow.com/questions/17244471/see-diff-between-current-state-and-last-commit)
+
 * Amazon AWS EC2
     * Set up Amazon AWS EC2 instance (free tier) for hosting the application. Useful links on setting up an instance -
         * http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html
