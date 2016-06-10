@@ -12,3 +12,6 @@ The first chapter talks about the different types of success (organisational, te
 This book is relevant to the project because it describes how to create meaningful user stories which act as an important means of communication between the developmers and the customers.
 
 The first chapter talks about what are user stories and their importance. It outlines the basic process to be followed when developing a user story and gives an introduction to releases and iterations and acceptance tests. Part IV (chapters 17-21) brings everything together in a comprehensive example. They take an example of  South Coast Nautical Supplies and some of its employees as they create a website to augment their print catalog. It identifies user roles, lays out user stories , estimate them, create a release plan and then write acceptance tests for the stories.
+
+# JavaTM Extreme Programming Cookbook
+review this book
