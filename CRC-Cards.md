@@ -1,0 +1,1 @@
+All CRC cards shown one at a time with a brief accompanying explanation. The second part of the page would have user stories and the corresponding CRC cards needed to fulfill the user stories.
